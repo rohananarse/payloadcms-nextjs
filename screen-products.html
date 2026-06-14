@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SAMPADA ENGINEERING WORKS | Technical Catalog</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&amp;family=Inter:wght@400;500&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed-dim": "#b8c8da",
+                      "on-tertiary": "#690006",
+                      "on-surface": "#e5e2e1",
+                      "tertiary-fixed-dim": "#ffb4ac",
+                      "outline": "#a98a7d",
+                      "surface-container-low": "#1c1b1b",
+                      "on-error-container": "#ffdad6",
+                      "background": "#131313",
+                      "on-secondary-fixed-variant": "#394857",
+                      "error": "#ffb4ab",
+                      "surface-container-highest": "#353535",
+                      "outline-variant": "#5a4136",
+                      "inverse-primary": "#a04100",
+                      "on-secondary-container": "#a7b7c8",
+                      "primary-container": "#ff6b00",
+                      "primary-fixed": "#ffdbcc",
+                      "inverse-surface": "#e5e2e1",
+                      "surface-variant": "#353535",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-tertiary-fixed-variant": "#93000d",
+                      "tertiary": "#ffb4ac",
+                      "surface-dim": "#131313",
+                      "tertiary-fixed": "#ffdad6",
+                      "secondary-fixed": "#d4e4f6",
+                      "on-secondary-fixed": "#0d1d2a",
+                      "on-primary": "#561f00",
+                      "secondary-container": "#394857",
+                      "primary-fixed-dim": "#ffb693",
+                      "on-error": "#690005",
+                      "on-primary-container": "#572000",
+                      "on-surface-variant": "#e2bfb0",
+                      "inverse-on-surface": "#313030",
+                      "surface-container-high": "#2a2a2a",
+                      "on-primary-fixed": "#351000",
+                      "secondary": "#b8c8da",
+                      "on-primary-fixed-variant": "#7a3000",
+                      "surface-tint": "#ffb693",
+                      "primary": "#ffb693",
+                      "on-tertiary-fixed": "#410002",
+                      "on-secondary": "#223240",
+                      "tertiary-container": "#ff675c",
+                      "surface-bright": "#393939",
+                      "error-container": "#93000a",
+                      "surface-container": "#20201f",
+                      "surface": "#131313",
+                      "on-tertiary-container": "#6a0006",
+                      "on-background": "#e5e2e1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "margin-desktop": "64px"
+              },
+              "fontFamily": {
+                      "label-caps": ["JetBrains Mono"],
+                      "headline-md": ["Hanken Grotesk"],
+                      "display-lg": ["Hanken Grotesk"],
+                      "headline-lg-mobile": ["Hanken Grotesk"],
+                      "body-md": ["Inter"],
+                      "headline-lg": ["Hanken Grotesk"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .technical-grid {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+        .glass-panel {
+            background: rgba(36, 36, 36, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md min-h-screen technical-grid">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-white/10 shadow-2xl shadow-primary/10 h-16 flex items-center justify-between px-margin-mobile md:px-margin-desktop">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-primary" data-icon="menu">menu</span>
+<h1 class="font-display-lg text-headline-md tracking-tighter text-primary">SAMPADA</h1>
+</div>
+<div class="hidden md:flex items-center gap-gutter">
+<nav class="flex gap-gutter">
+<a class="font-label-caps text-label-caps text-primary border-l-2 border-primary pl-2 duration-200 ease-in-out" href="#">PRODUCTS</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:bg-white/5 transition-colors duration-200 ease-in-out" href="#">PROCESS</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:bg-white/5 transition-colors duration-200 ease-in-out" href="#">ENGINEERING</a>
+</nav>
+<div class="w-px h-6 bg-outline-variant"></div>
+<span class="material-symbols-outlined text-primary" data-icon="search">search</span>
+</div>
+</header>
+<main class="pt-24 pb-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Hero Section & Category Filters -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-base border-l-4 border-primary pl-gutter mb-gutter">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">Precision Defined</span>
+<h2 class="font-headline-lg text-headline-lg">Technical Product Catalog</h2>
+</div>
+<div class="flex flex-wrap gap-base">
+<button class="px-6 py-2 bg-primary-container text-on-primary-container font-label-caps text-label-caps rounded-lg">ALL UNITS</button>
+<button class="px-6 py-2 glass-panel text-on-surface-variant font-label-caps text-label-caps rounded-lg hover:text-primary transition-colors">SHEET METAL</button>
+<button class="px-6 py-2 glass-panel text-on-surface-variant font-label-caps text-label-caps rounded-lg hover:text-primary transition-colors">ELECTRICAL</button>
+<button class="px-6 py-2 glass-panel text-on-surface-variant font-label-caps text-label-caps rounded-lg hover:text-primary transition-colors">AUTOMOTIVE</button>
+</div>
+</div>
+</section>
+<!-- Product Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1: Blanking Tool Sets -->
+<article class="glass-panel group hover:border-primary/50 transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A high-contrast macro photograph of precision-engineered blanking tool sets made of hardened steel. The tools feature sharp, clean edges and are arranged on a dark, reflective surface in an industrial setting. Soft, dramatic side-lighting highlights the metallic texture and technical precision, maintaining a dark engineering aesthetic with subtle orange highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoa41DKuNQ2jynpZ7GF8ejt_5o7A3DnsIE20cxcrol68rMy6S1O0Xao-Uz73bQOcmn3aSzJk29jwrqyduBAMAaFezwhkEgUUdKYOHgMT4w9T9puDZlW3Cs4vCIwR6EYvhVcJek-vXfOAChot19OAbyNNtU4pvaRb404fE-5aDtFRNdpZk3Jx3OiNTkvW-prEnrIzjh1UKCtpsEhuMnPU_w06Up5CJ8yTI7GFrN_UelaQCR4QWFeJwVaBlw8wIdOZAL5SWF8aFsWP4"/>
+<div class="absolute top-4 right-4 bg-primary text-on-primary font-label-caps text-[10px] px-2 py-1 tracking-widest">SERIES-95</div>
+</div>
+<div class="p-gutter">
+<h3 class="font-headline-md text-2xl mb-2">Blanking Tool Sets</h3>
+<p class="text-on-surface-variant font-body-md mb-6 line-clamp-2">High-velocity precision stamping dies engineered for extreme duty cycles and geometric consistency.</p>
+<div class="space-y-3">
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">MATERIAL</span>
+<span class="font-label-caps text-label-caps text-on-surface">D2 HARDENED STEEL</span>
+</div>
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">TOLERANCE</span>
+<span class="font-label-caps text-label-caps text-on-surface">± 0.005 MM</span>
+</div>
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">LIFE CYCLE</span>
+<span class="font-label-caps text-label-caps text-on-surface">1M+ STROKES</span>
+</div>
+</div>
+<button class="mt-8 w-full py-3 border border-primary text-primary font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-all duration-300 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="settings_input_component">settings_input_component</span>
+                        VIEW DATA SHEET
+                    </button>
+</div>
+</article>
+<!-- Card 2: Busbar Assemblies -->
+<article class="glass-panel group hover:border-primary/50 transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A detailed macro shot of heavy-duty copper busbar assemblies with high-quality nickel plating. The components show complex bends and precision-drilled mounting holes, arranged against a dark carbon fiber background. The lighting is cold and clinical, emphasizing the electrical conductivity and clean industrial design of the components with vibrant copper-orange reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwPKYPcKWqznYv7mpNLau4BDb3kHrvMCWqJ2YSdqY4eN-eV1t-m81p4yYzPBv6CguPLUx-fuUrDTYk2umj9RfCBeOujb5BO9jSelliZbnFLFibBjOzkdkaMeGP4XGp1NyriMSVH2q_Ler6oIyN-WLCRvxh5GXaOzx14nemcXIrCkSjKFcYgMfvOXScWJfjjB_7SJALKo4u6C1y_S5EaT-pLgck1lGbErz_NoJUUcqXlh3sKajdF7c4Y6M5R7NTHuqljsjwGRN6YY0"/>
+<div class="absolute top-4 right-4 bg-primary text-on-primary font-label-caps text-[10px] px-2 py-1 tracking-widest">ELEC-PRO</div>
+</div>
+<div class="p-gutter">
+<h3 class="font-headline-md text-2xl mb-2">Busbar Assemblies</h3>
+<p class="text-on-surface-variant font-body-md mb-6 line-clamp-2">Low-resistance power distribution units for aerospace and heavy industrial switchgear applications.</p>
+<div class="space-y-3">
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">CONDUCTIVITY</span>
+<span class="font-label-caps text-label-caps text-on-surface">101% IACS</span>
+</div>
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">PLATING</span>
+<span class="font-label-caps text-label-caps text-on-surface">SILVER / NICKEL</span>
+</div>
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">AMPERAGE</span>
+<span class="font-label-caps text-label-caps text-on-surface">UP TO 4000A</span>
+</div>
+</div>
+<button class="mt-8 w-full py-3 border border-primary text-primary font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-all duration-300 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="electric_bolt">electric_bolt</span>
+                        VIEW DATA SHEET
+                    </button>
+</div>
+</article>
+<!-- Card 3: Chassis Brackets -->
+<article class="glass-panel group hover:border-primary/50 transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Technical view of structural automotive chassis brackets made of cold-rolled steel. The photo captures the industrial texture of the metal, featuring laser-cut profiles and precision weldment points. The setting is a dark engineering lab with atmospheric blue and orange lighting that accentuates the structural integrity and heavy-duty nature of the hardware." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMwTlkbsj8Z8t8rohwEDV1_ASsaL1LWm6As41Pmb6WyyoMxya433lH0ZTK4gRrX6UWm7PWZEU60HDnAqgNcddItDOvbXw4TWGMjRFdsLuowOeLyKpufRavM9o5IS7JrtqbQFEaOFEN3Q6LPtADXXIcC2QXNE4aK6k-WtVaXBZs5KcTXwa4SZjjccayzJMsY2c2j41Ss-WG-cAeFTWWLnV3e5ttx9PxR--SyIcpPW_7Jjpz9548hXbqs7gjdu4J2ZlNTNkHFTdGJDw"/>
+<div class="absolute top-4 right-4 bg-primary text-on-primary font-label-caps text-[10px] px-2 py-1 tracking-widest">AUTO-FRAME</div>
+</div>
+<div class="p-gutter">
+<h3 class="font-headline-md text-2xl mb-2">Chassis Brackets</h3>
+<p class="text-on-surface-variant font-body-md mb-6 line-clamp-2">Rigid structural components for vehicle frames, designed for high-stress vibration environments.</p>
+<div class="space-y-3">
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">YIELD STRENGTH</span>
+<span class="font-label-caps text-label-caps text-on-surface">550 MPA</span>
+</div>
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">TREATMENT</span>
+<span class="font-label-caps text-label-caps text-on-surface">POWDER COAT</span>
+</div>
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">MOUNTING</span>
+<span class="font-label-caps text-label-caps text-on-surface">M12 BOLT PATTERN</span>
+</div>
+</div>
+<button class="mt-8 w-full py-3 border border-primary text-primary font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-all duration-300 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="directions_car">directions_car</span>
+                        VIEW DATA SHEET
+                    </button>
+</div>
+</article>
+<!-- Card 4: Molding Inserts -->
+<article class="glass-panel group hover:border-primary/50 transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A collection of small, intricate brass and stainless steel molding inserts shown in extreme macro detail. The knurled surfaces and internal threads are crisp and clear. The background is a matte black engineering surface, and the lighting is cinematic, casting long shadows that emphasize the complex micro-geometry and precision machining." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJS-y9d02fdXbHaxUoNTH3srhCEhyKlz3JOF-yk_LVaNQ8b0QJZYTLnDxMrr0-aU2DbyQzqHMPbuEiLi5gpkxUgAjWzkZQ0ZPsv6c_Y3Lu3ZJMs_c2UuldtsmgP1venYHAQkcOeg2xXsi72iUbkN7D55C2u39GIEL4iX3hb2Oyflt6P2NfEyqRl3D1Qa9wfkmtMne0SddH56BOcw0qMHAFUkD1aZNwaGMcriNxfWQS3ODMqijYjtW2mC4S0FfQ4uX63silchjDVKc"/>
+<div class="absolute top-4 right-4 bg-primary text-on-primary font-label-caps text-[10px] px-2 py-1 tracking-widest">MICRO-FAB</div>
+</div>
+<div class="p-gutter">
+<h3 class="font-headline-md text-2xl mb-2">Molding Inserts</h3>
+<p class="text-on-surface-variant font-body-md mb-6 line-clamp-2">Precision knurled inserts for plastic injection molding, ensuring permanent thread integrity.</p>
+<div class="space-y-3">
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">INTERNAL THREAD</span>
+<span class="font-label-caps text-label-caps text-on-surface">M3 - M8 RANGE</span>
+</div>
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">KNURLING</span>
+<span class="font-label-caps text-label-caps text-on-surface">DIAMOND/STRAIGHT</span>
+</div>
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="font-label-caps text-label-caps text-outline">PULL-OUT RES.</span>
+<span class="font-label-caps text-label-caps text-on-surface">HIGH TORQUE</span>
+</div>
+</div>
+<button class="mt-8 w-full py-3 border border-primary text-primary font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-all duration-300 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="hardware">hardware</span>
+                        VIEW DATA SHEET
+                    </button>
+</div>
+</article>
+<!-- Card 5: Engineering Add-on -->
+<div class="glass-panel p-gutter flex flex-col items-center justify-center text-center space-y-4 border-dashed border-outline-variant hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-5xl group-hover:scale-110 transition-transform" data-icon="add_circle">add_circle</span>
+<div>
+<h3 class="font-headline-md text-xl">Custom Fabrication</h3>
+<p class="text-on-surface-variant text-sm mt-2">Need a bespoke engineering solution?<br/>Consult our technical desk.</p>
+</div>
+<button class="px-6 py-2 bg-white/5 hover:bg-white/10 text-on-surface font-label-caps text-label-caps rounded transition-colors">SUBMIT BLUEPRINTS</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-surface/90 backdrop-blur-xl border-t border-white/5 shadow-[0_-8px_32px_rgba(0,0,0,0.4)] flex justify-around items-center py-2 pb-safe">
+<div class="flex flex-col items-center justify-center text-primary active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-caps text-label-caps">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+<span class="font-label-caps text-label-caps">Products</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="account_tree">account_tree</span>
+<span class="font-label-caps text-label-caps">Process</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="send_money">send_money</span>
+<span class="font-label-caps text-label-caps">Quote</span>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full flex flex-col gap-gutter px-margin-mobile py-12 md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-start gap-gutter">
+<div>
+<h4 class="font-headline-md text-on-surface mb-4">SAMPADA</h4>
+<p class="text-secondary font-body-md max-w-sm">Leading the industry in precision machining and engineering works since 1995. Delivering high-tolerance components for global leaders.</p>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps text-primary">RESOURCES</span>
+<a class="text-on-surface-variant hover:text-primary underline transition-opacity" href="#">Technical Specs</a>
+<a class="text-on-surface-variant hover:text-primary underline transition-opacity" href="#">Quality Assurance</a>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps text-primary">LEGAL</span>
+<a class="text-on-surface-variant hover:text-primary underline transition-opacity" href="#">Privacy Protocol</a>
+<a class="text-on-surface-variant hover:text-primary underline transition-opacity" href="#">Global Logistics</a>
+</div>
+</div>
+</div>
+<div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="text-on-surface-variant font-body-md">© 2024 SAMPADA ENGINEERING WORKS. PRECISION DEFINED.</span>
+<div class="flex gap-gutter">
+<span class="material-symbols-outlined text-outline hover:text-primary cursor-pointer" data-icon="precision_manufacturing">precision_manufacturing</span>
+<span class="material-symbols-outlined text-outline hover:text-primary cursor-pointer" data-icon="verified">verified</span>
+<span class="material-symbols-outlined text-outline hover:text-primary cursor-pointer" data-icon="rocket_launch">rocket_launch</span>
+</div>
+</div>
+</footer>
+</body></html>

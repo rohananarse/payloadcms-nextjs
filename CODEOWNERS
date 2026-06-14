@@ -1,0 +1,29 @@
+# Code Owners - CODEOWNERS file for automatic reviewer assignment
+# This file assigns code reviewers to pull requests based on file paths
+# Reviewers will be automatically requested when PRs modify these files
+
+# Global fallback - all files
+* @sampadaeng
+
+# Next.js App Routes
+app/ @sampadaeng
+
+# Components & UI
+components/ @sampadaeng
+
+# Styling & Configuration
+tailwind.config.ts @sampadaeng
+postcss.config.js @sampadaeng
+next.config.js @sampadaeng
+
+# TypeScript & Build Config
+tsconfig.json @sampadaeng
+.eslintrc.json @sampadaeng
+
+# Documentation
+README.md @sampadaeng
+CONTRIBUTING.md @sampadaeng
+CODEOWNERS @sampadaeng
+
+# Pull Request templates and GitHub workflows
+.github/ @sampadaeng

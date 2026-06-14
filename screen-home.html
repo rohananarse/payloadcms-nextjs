@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>SAMPADA ENGINEERING WORKS | Precision Defined</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#b8c8da",
+                        "on-tertiary": "#690006",
+                        "on-surface": "#e5e2e1",
+                        "tertiary-fixed-dim": "#ffb4ac",
+                        "outline": "#a98a7d",
+                        "surface-container-low": "#1c1b1b",
+                        "on-error-container": "#ffdad6",
+                        "background": "#131313",
+                        "on-secondary-fixed-variant": "#394857",
+                        "error": "#ffb4ab",
+                        "surface-container-highest": "#353535",
+                        "outline-variant": "#5a4136",
+                        "inverse-primary": "#a04100",
+                        "on-secondary-container": "#a7b7c8",
+                        "primary-container": "#ff6b00",
+                        "primary-fixed": "#ffdbcc",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-variant": "#353535",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-tertiary-fixed-variant": "#93000d",
+                        "tertiary": "#ffb4ac",
+                        "surface-dim": "#131313",
+                        "tertiary-fixed": "#ffdad6",
+                        "secondary-fixed": "#d4e4f6",
+                        "on-secondary-fixed": "#0d1d2a",
+                        "on-primary": "#561f00",
+                        "secondary-container": "#394857",
+                        "primary-fixed-dim": "#ffb693",
+                        "on-error": "#690005",
+                        "on-primary-container": "#572000",
+                        "on-surface-variant": "#e2bfb0",
+                        "inverse-on-surface": "#313030",
+                        "surface-container-high": "#2a2a2a",
+                        "on-primary-fixed": "#351000",
+                        "secondary": "#b8c8da",
+                        "on-primary-fixed-variant": "#7a3000",
+                        "surface-tint": "#ffb693",
+                        "primary": "#ffb693",
+                        "on-tertiary-fixed": "#410002",
+                        "on-secondary": "#223240",
+                        "tertiary-container": "#ff675c",
+                        "surface-bright": "#393939",
+                        "error-container": "#93000a",
+                        "surface-container": "#20201f",
+                        "surface": "#131313",
+                        "on-tertiary-container": "#6a0006",
+                        "on-background": "#e5e2e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["JetBrains Mono"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .technical-grid {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+
+        .glass-panel {
+            background: rgba(36, 36, 36, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .safety-orange-glow {
+            box-shadow: 0 0 32px rgba(255, 107, 0, 0.15);
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background selection:bg-primary-container selection:text-on-primary-container">
+    <!-- TopAppBar -->
+    <header
+        class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md text-primary border-b border-white/10 shadow-2xl shadow-primary/10 flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16">
+        <div class="flex items-center gap-base">
+            <span
+                class="material-symbols-outlined cursor-pointer hover:bg-white/5 transition-colors duration-200 ease-in-out p-2 rounded-lg">menu</span>
+            <h1 class="font-display-lg text-headline-md tracking-tighter text-primary">SAMPADA</h1>
+        </div>
+        <nav class="hidden md:flex gap-gutter items-center">
+            <a class="font-label-caps text-label-caps text-primary border-l-2 border-primary pl-2 duration-200 ease-in-out"
+                href="#">Precision Machining</a>
+            <a class="font-label-caps text-label-caps text-on-surface-variant hover:bg-white/5 transition-colors duration-200 ease-in-out px-2 py-1"
+                href="#">Aerospace</a>
+            <a class="font-label-caps text-label-caps text-on-surface-variant hover:bg-white/5 transition-colors duration-200 ease-in-out px-2 py-1"
+                href="#">Tooling</a>
+            <a class="font-label-caps text-label-caps text-on-surface-variant hover:bg-white/5 transition-colors duration-200 ease-in-out px-2 py-1"
+                href="#">Contact</a>
+        </nav>
+        <div class="flex items-center">
+            <span
+                class="material-symbols-outlined cursor-pointer hover:bg-white/5 transition-colors duration-200 ease-in-out p-2 rounded-lg">search</span>
+        </div>
+    </header>
+    <main class="pt-16">
+        <!-- Hero Section: Split Screen -->
+        <section class="min-h-[870px] flex flex-col md:flex-row overflow-hidden">
+            <!-- Content Left -->
+            <div
+                class="w-full md:w-1/2 flex flex-col justify-center px-margin-mobile md:px-margin-desktop py-12 technical-grid relative border-r border-white/5">
+                <div class="absolute inset-0 bg-gradient-to-tr from-background via-transparent to-transparent z-0">
+                </div>
+                <div class="relative z-10">
+                    <div class="mb-base flex items-center gap-2">
+                        <span class="h-[2px] w-8 bg-primary-container"></span>
+                        <span class="font-label-caps text-label-caps text-primary-container">ESTABLISHED 1995</span>
+                    </div>
+                    <h2 class="font-display-lg text-headline-lg md:text-display-lg mb-gutter max-w-xl">
+                        Precision <span class="text-primary-container">Engineering</span> Since 1995
+                    </h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-lg">
+                        Delivering high-stakes mechanical solutions for aerospace, automotive, and heavy industry
+                        sectors with nanometer accuracy.
+                    </p>
+                    <div class="flex flex-wrap gap-base">
+                        <button
+                            class="bg-primary-container text-on-primary-container px-8 py-4 font-label-caps text-label-caps font-bold hover:scale-[1.02] active:scale-95 transition-all shadow-xl shadow-primary-container/20">
+                            VIEW PORTFOLIO
+                        </button>
+                        <button
+                            class="border border-outline-variant bg-white/5 backdrop-blur-sm px-8 py-4 font-label-caps text-label-caps text-on-surface hover:bg-white/10 transition-all">
+                            TECHNICAL SPECS
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Image Right -->
+            <div class="w-full md:w-1/2 relative min-h-[400px] md:min-h-0">
+                <img alt="Engineering Excellence"
+                    class="absolute inset-0 w-full h-full object-cover grayscale-[0.2] contrast-[1.1]"
+                    data-alt="A macro shot of a CNC milling machine precision cutting a block of high-grade aerospace titanium. The lighting is cold and atmospheric with sparks of orange flying from the tool head. The environment is a clean, modern engineering facility with a dark, high-contrast industrial aesthetic, emphasizing geometric perfection and advanced manufacturing technology."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCCAsRHehUgMRnN2gtqUbLN2VZ69BwKdQKAzUgCfD4o018jkhC1Fs-Uf_CVSBshdCpjo9GJBRQRkvVMf3Gie8SCiRj6Z0H31pOpHo2ciu5ixtPgB-lgyVRp8GaFNlG_kUwHvTintwhw8LIKvDE3PC74a8dgbROx0L626-zR_Br2zBomoon0TdCGWcNCZInsz9HErLe53slyhKYxDH-SppYaytojZGHkI6yYLz3w4ieRrH45-gLJzVKTG-lvw_ob5yZIuaH6BJuLcw">
+                <div class="absolute inset-0 bg-gradient-to-r from-background via-transparent to-transparent"></div>
+            </div>
+        </section>
+        <!-- Legacy Counter -->
+        <section
+            class="bg-surface-container-low border-y border-outline-variant py-12 px-margin-mobile md:px-margin-desktop">
+            <div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                <div class="flex flex-col gap-1 border-l-2 border-primary-container pl-6">
+                    <span class="font-display-lg text-headline-lg text-primary-container">30+</span>
+                    <span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Years
+                        Experience</span>
+                </div>
+                <div class="flex flex-col gap-1 border-l-2 border-primary-container pl-6">
+                    <span class="font-display-lg text-headline-lg text-primary-container">ISO</span>
+                    <span class="font-label-caps text-label-caps text-on-surface-variant uppercase">In-House Tool
+                        Room</span>
+                </div>
+                <div class="flex flex-col gap-1 border-l-2 border-primary-container pl-6">
+                    <span class="font-display-lg text-headline-lg text-primary-container">450+</span>
+                    <span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Custom Engineering
+                        Projects</span>
+                </div>
+            </div>
+        </section>
+        <!-- Engineering Portfolio: Bento Grid Style -->
+        <section class="py-24 px-margin-mobile md:px-margin-desktop technical-grid">
+            <div class="max-w-container-max mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-gutter">
+                    <div>
+                        <span class="font-label-caps text-label-caps text-primary-container mb-2 block">CORE
+                            CAPABILITIES</span>
+                        <h3 class="font-headline-lg text-headline-lg">Engineering Portfolio</h3>
+                    </div>
+                    <p class="font-body-md text-body-md text-on-surface-variant max-w-sm mb-2">
+                        Advanced machining and assembly solutions designed for critical failure-proof applications.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+                    <!-- Card 1 -->
+                    <div class="md:col-span-8 group relative overflow-hidden glass-panel safety-orange-glow h-[400px]">
+                        <img alt="Sheet Metal"
+                            class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-40"
+                            data-alt="Close-up of complex sheet metal assembly with precise welds and laser-cut patterns. The metal has a brushed finish reflecting orange industrial lighting. The composition is dramatic and moody, set in a dark engineering environment with high-contrast shadows and clean metallic highlights, emphasizing the high-fidelity of heavy manufacturing."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCJv_zSoWTkertOJJzYMv0mfZlP361toDuY-om_ueQO-QLj61nRLvTvoX00CzkrfM0yBfWYwmgUXIdWOotnqTDyl5OuBrM2f172duq5NmRd9ZXV33twY-7qt0JGkCeOY3AK83b4oYJGrNK6n4Lpg3lAY1xqnXw6bz8dvsG3hp6dJv4bvA5g-7iy8diw5Luj0h5a4f0P90gVK2903Xz1UA1VOv4F3ife58NoTXku6rPiHjVNne969BjpdCCSw_Apk4ltYfxClkJg-I">
+                        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent">
+                        </div>
+                        <div class="absolute bottom-0 left-0 p-8">
+                            <span
+                                class="font-label-caps text-label-caps text-primary-container mb-2 block">MANUFACTURING</span>
+                            <h4 class="font-headline-md text-headline-md mb-4">Precision Sheet Metal</h4>
+                            <button
+                                class="flex items-center gap-2 text-label-caps font-label-caps text-primary hover:gap-4 transition-all">
+                                EXPLORE DETAILS <span class="material-symbols-outlined">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="md:col-span-4 group relative overflow-hidden glass-panel h-[400px]">
+                        <img alt="Tooling"
+                            class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-30"
+                            data-alt="Highly complex metal tooling dies arranged neatly in an engineering lab. The lighting is surgical and bright white, contrasting with the dark charcoal workbench. Each piece shows meticulous machining marks and technical precision. The visual style is minimal and sterile, reflecting the high-stakes accuracy of industrial tooling solutions."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR6EKFXXeLcVjQzZoZD0qGAgAZ35lMTF5l6sbKGZy1cdHJ9CuO-RsdlXsWeuS-6TtAry_4Nn8Uoh5vBaGCiMB9fTQIUuxxQH5Y9qEYdqYhAZUsijqwdAMVdvhp_7JMGYaI2bS55q3Nr0LiElCFs1e3KXXyo9JBULXQnQzlJ9YXHPYb6Lk41Sp4LpmRaNSqWHX-HNUeDTA4PWF4_63G3q9Kt9AeRPQsX0UXd0A-2YatMaQ3f8VUGEZpa3ix2Eyzz-Ix5Mz2sZ3SoAI">
+                        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent">
+                        </div>
+                        <div class="absolute bottom-0 left-0 p-8">
+                            <span
+                                class="font-label-caps text-label-caps text-primary-container mb-2 block">ENGINEERING</span>
+                            <h4 class="font-headline-md text-headline-md mb-4">Advanced Tooling</h4>
+                            <button
+                                class="flex items-center gap-2 text-label-caps font-label-caps text-primary hover:gap-4 transition-all">
+                                VIEW SPECS <span class="material-symbols-outlined">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="md:col-span-4 group relative overflow-hidden glass-panel h-[350px]">
+                        <div class="absolute inset-0 p-8 flex flex-col justify-end bg-surface-container">
+                            <h4 class="font-headline-md text-headline-md mb-2">Defense Specs</h4>
+                            <p class="font-body-md text-body-md text-on-surface-variant mb-6">MIL-SPEC compliant
+                                component manufacturing for high-stress environments.</p>
+                            <span class="material-symbols-outlined text-primary-container text-4xl">verified</span>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="md:col-span-8 group relative overflow-hidden glass-panel h-[350px]">
+                        <img alt="Assembly"
+                            class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-20"
+                            data-alt="A wide shot of a high-tech robotic assembly line in a darkened factory hall. Beams of orange light track along the metal surfaces as mechanical arms move with precision. The aesthetic is futuristic and industrial, with a heavy emphasis on automation, dark charcoal surfaces, and clean safety orange accents throughout the tech-driven landscape."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbgnFR28S38dpxQX3R2_OAENa4gkwmlwne0QScZeaRNxdXb1o4c8eJS7UQKen80XN9I1PjVCt1vhWujlnqy_GcnpLoxWBMzhWvNENOno2kTp-E-bxWdqFjZB20VRbXFpdJpwGQGTSLTgDCOfNOVcgT423A3mJNfdrc5uGQx6kx1BRf5O4qmlQVWu2QUf3BAmNPd-g6JBAZHdnrWSUzjgTciaO8T_urbjmpROTBCtMUCnw5ENq1x2eRolnX2uqCPG3BqDsSW90ikcQ">
+                        <div class="absolute inset-0 p-8 flex flex-col justify-center max-w-lg">
+                            <h4 class="font-headline-md text-headline-md mb-4">Modular Assembly</h4>
+                            <p class="font-body-md text-body-md text-on-surface-variant mb-6">Streamlined integration
+                                for complex sub-systems across various industrial platforms.</p>
+                            <button
+                                class="w-fit border border-primary-container text-primary-container px-6 py-2 font-label-caps text-label-caps hover:bg-primary-container hover:text-on-primary-container transition-all">
+                                LEARN PROCESS
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Vertical Process Timeline -->
+        <section class="py-24 bg-surface-container-lowest overflow-hidden">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="text-center mb-16">
+                    <span class="font-label-caps text-label-caps text-primary-container uppercase">Operational
+                        Workflow</span>
+                    <h3 class="font-headline-lg text-headline-lg mt-2">The Engineering Process</h3>
+                </div>
+                <div class="relative max-w-4xl mx-auto">
+                    <!-- Vertical Line -->
+                    <div
+                        class="absolute left-1/2 transform -translate-x-1/2 h-full w-[1px] bg-outline-variant/30 hidden md:block">
+                    </div>
+                    <!-- Step 1 -->
+                    <div class="relative mb-24 flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-[45%] text-right hidden md:block">
+                            <h5 class="font-headline-md text-headline-md text-primary-container">01</h5>
+                            <span class="font-label-caps text-label-caps text-on-surface-variant">THE BLUEPRINT</span>
+                        </div>
+                        <div
+                            class="w-12 h-12 glass-panel rounded-full flex items-center justify-center z-10 relative bg-background">
+                            <span class="material-symbols-outlined text-primary-container">architecture</span>
+                        </div>
+                        <div class="md:w-[45%] mt-4 md:mt-0 glass-panel p-gutter">
+                            <h5 class="font-headline-md text-headline-md mb-2 block md:hidden">01. Conceptual Design
+                            </h5>
+                            <h5 class="font-headline-md text-headline-md mb-2 hidden md:block">Conceptual Design</h5>
+                            <p class="font-body-md text-body-md text-on-surface-variant">Utilizing high-end CAD/CAM
+                                software to simulate and optimize component geometry for maximum performance and
+                                durability.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="relative mb-24 flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-[45%] mt-4 md:mt-0 glass-panel p-gutter md:order-1 order-2">
+                            <h5 class="font-headline-md text-headline-md mb-2 block md:hidden">02. Precision Tooling
+                            </h5>
+                            <h5 class="font-headline-md text-headline-md mb-2 hidden md:block">Precision Tooling</h5>
+                            <p class="font-body-md text-body-md text-on-surface-variant">Crafting custom dies and jigs
+                                in our in-house facility to guarantee consistent quality across high-volume production
+                                cycles.</p>
+                        </div>
+                        <div
+                            class="w-12 h-12 glass-panel rounded-full flex items-center justify-center z-10 relative bg-background md:order-2 order-1">
+                            <span class="material-symbols-outlined text-primary-container">build</span>
+                        </div>
+                        <div class="md:w-[45%] text-left hidden md:block md:order-3">
+                            <h5 class="font-headline-md text-headline-md text-primary-container">02</h5>
+                            <span class="font-label-caps text-label-caps text-on-surface-variant">THE FABRICATION</span>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="relative flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-[45%] text-right hidden md:block">
+                            <h5 class="font-headline-md text-headline-md text-primary-container">03</h5>
+                            <span class="font-label-caps text-label-caps text-on-surface-variant">THE DELIVERY</span>
+                        </div>
+                        <div
+                            class="w-12 h-12 glass-panel rounded-full flex items-center justify-center z-10 relative bg-background">
+                            <span
+                                class="material-symbols-outlined text-primary-container">precision_manufacturing</span>
+                        </div>
+                        <div class="md:w-[45%] mt-4 md:mt-0 glass-panel p-gutter">
+                            <h5 class="font-headline-md text-headline-md mb-2 block md:hidden">03. High-Fidelity Mfg.
+                            </h5>
+                            <h5 class="font-headline-md text-headline-md mb-2 hidden md:block">High-Fidelity Mfg.</h5>
+                            <p class="font-body-md text-body-md text-on-surface-variant">Rigorous execution using 5-axis
+                                CNC and specialized forming techniques followed by automated quality assurance
+                                protocols.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="py-24 px-margin-mobile md:px-margin-desktop technical-grid relative">
+            <div class="max-w-4xl mx-auto glass-panel p-gutter md:p-12 safety-orange-glow relative z-10">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="font-headline-lg text-headline-lg mb-gutter">Contact Engineering</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-gutter">
+                            Submit your technical requirements for a detailed engineering evaluation and quote within 24
+                            hours.
+                        </p>
+                        <div class="flex flex-col gap-4">
+                            <div class="flex items-center gap-4">
+                                <span class="material-symbols-outlined text-primary-container">location_on</span>
+                                <span class="font-body-md text-body-md">Industrial Hub, Block 12, Engineering Way</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span class="material-symbols-outlined text-primary-container">mail</span>
+                                <span class="font-body-md text-body-md">contact@sampadaeng.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="flex flex-col gap-4">
+                        <input
+                            class="bg-background border border-outline-variant p-4 font-label-caps text-label-caps text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all outline-none"
+                            placeholder="FULL NAME" type="text">
+                        <input
+                            class="bg-background border border-outline-variant p-4 font-label-caps text-label-caps text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all outline-none"
+                            placeholder="TECHNICAL EMAIL" type="email">
+                        <textarea
+                            class="bg-background border border-outline-variant p-4 font-label-caps text-label-caps text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all outline-none"
+                            placeholder="PROJECT REQUIREMENTS" rows="4"></textarea>
+                        <button
+                            class="bg-primary-container text-on-primary-container py-4 font-label-caps text-label-caps font-bold hover:brightness-110 transition-all">
+                            SEND REQUEST
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="absolute inset-0 bg-primary-container/5 pointer-events-none"></div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full border-t border-outline-variant bg-surface-container-lowest flex flex-col gap-gutter px-margin-mobile py-12 md:px-margin-desktop">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-gutter">
+            <h2 class="font-headline-md text-on-surface">SAMPADA</h2>
+            <div class="flex flex-wrap gap-gutter">
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline transition-opacity"
+                    href="#">Privacy Protocol</a>
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline transition-opacity"
+                    href="#">Technical Specs</a>
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline transition-opacity"
+                    href="#">Quality Assurance</a>
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline transition-opacity"
+                    href="#">Global Logistics</a>
+            </div>
+        </div>
+        <div class="flex flex-col md:flex-row justify-between pt-gutter border-t border-white/5 items-center gap-4">
+            <p class="font-body-md text-body-md text-secondary uppercase tracking-wider">© 2024 SAMPADA ENGINEERING
+                WORKS. PRECISION DEFINED.</p>
+            <div class="flex gap-4">
+                <span
+                    class="material-symbols-outlined text-on-surface-variant hover:text-primary-container cursor-pointer transition-colors">hub</span>
+                <span
+                    class="material-symbols-outlined text-on-surface-variant hover:text-primary-container cursor-pointer transition-colors">settings_input_component</span>
+                <span
+                    class="material-symbols-outlined text-on-surface-variant hover:text-primary-container cursor-pointer transition-colors">memory</span>
+            </div>
+        </div>
+    </footer>
+    <!-- Mobile Navigation Suppressed as per context, using BottomNavBar for consistency in mobile view if required by Shared JSON -->
+    <div class="md:hidden">
+        <nav
+            class="fixed bottom-0 w-full z-50 bg-surface/90 backdrop-blur-xl border-t border-white/5 shadow-[0_-8px_32px_rgba(0,0,0,0.4)] flex justify-around items-center py-2 pb-safe">
+            <div class="flex flex-col items-center justify-center text-primary active:scale-95 transition-all">
+                <span class="material-symbols-outlined">home</span>
+                <span class="font-label-caps text-label-caps">Home</span>
+            </div>
+            <div
+                class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary/80 active:scale-95 transition-all">
+                <span class="material-symbols-outlined">inventory_2</span>
+                <span class="font-label-caps text-label-caps">Products</span>
+            </div>
+            <div
+                class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary/80 active:scale-95 transition-all">
+                <span class="material-symbols-outlined">account_tree</span>
+                <span class="font-label-caps text-label-caps">Process</span>
+            </div>
+            <div
+                class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary/80 active:scale-95 transition-all">
+                <span class="material-symbols-outlined">send_money</span>
+                <span class="font-label-caps text-label-caps">Quote</span>
+            </div>
+        </nav>
+    </div>
+
+
+</body>
+
+</html>

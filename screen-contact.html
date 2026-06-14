@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&amp;family=Inter:wght@400&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .technical-grid {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+        .glass-panel {
+            background: rgba(36, 36, 36, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed-dim": "#b8c8da",
+                      "on-tertiary": "#690006",
+                      "on-surface": "#e5e2e1",
+                      "tertiary-fixed-dim": "#ffb4ac",
+                      "outline": "#a98a7d",
+                      "surface-container-low": "#1c1b1b",
+                      "on-error-container": "#ffdad6",
+                      "background": "#131313",
+                      "on-secondary-fixed-variant": "#394857",
+                      "error": "#ffb4ab",
+                      "surface-container-highest": "#353535",
+                      "outline-variant": "#5a4136",
+                      "inverse-primary": "#a04100",
+                      "on-secondary-container": "#a7b7c8",
+                      "primary-container": "#ff6b00",
+                      "primary-fixed": "#ffdbcc",
+                      "inverse-surface": "#e5e2e1",
+                      "surface-variant": "#353535",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-tertiary-fixed-variant": "#93000d",
+                      "tertiary": "#ffb4ac",
+                      "surface-dim": "#131313",
+                      "tertiary-fixed": "#ffdad6",
+                      "secondary-fixed": "#d4e4f6",
+                      "on-secondary-fixed": "#0d1d2a",
+                      "on-primary": "#561f00",
+                      "secondary-container": "#394857",
+                      "primary-fixed-dim": "#ffb693",
+                      "on-error": "#690005",
+                      "on-primary-container": "#572000",
+                      "on-surface-variant": "#e2bfb0",
+                      "inverse-on-surface": "#313030",
+                      "surface-container-high": "#2a2a2a",
+                      "on-primary-fixed": "#351000",
+                      "secondary": "#b8c8da",
+                      "on-primary-fixed-variant": "#7a3000",
+                      "surface-tint": "#ffb693",
+                      "primary": "#ffb693",
+                      "on-tertiary-fixed": "#410002",
+                      "on-secondary": "#223240",
+                      "tertiary-container": "#ff675c",
+                      "surface-bright": "#393939",
+                      "error-container": "#93000a",
+                      "surface-container": "#20201f",
+                      "surface": "#131313",
+                      "on-tertiary-container": "#6a0006",
+                      "on-background": "#e5e2e1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "margin-desktop": "64px"
+              },
+              "fontFamily": {
+                      "label-caps": ["JetBrains Mono"],
+                      "headline-md": ["Hanken Grotesk"],
+                      "display-lg": ["Hanken Grotesk"],
+                      "headline-lg-mobile": ["Hanken Grotesk"],
+                      "body-md": ["Inter"],
+                      "headline-lg": ["Hanken Grotesk"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container technical-grid">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-white/10 shadow-2xl shadow-primary/10 flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+<span class="font-display-lg text-headline-md tracking-tighter text-primary">SAMPADA</span>
+</div>
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-primary cursor-pointer">search</span>
+</div>
+</header>
+<div class="flex min-h-screen pt-16">
+<!-- NavigationDrawer (Visible on Desktop) -->
+<aside class="hidden md:flex flex-col p-base h-full w-80 fixed left-0 bg-surface-container border-r border-outline-variant shadow-2xl z-40">
+<div class="mb-gutter">
+<p class="font-headline-md text-primary p-2">ENGINEERING WORKS</p>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-4 p-4 text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-transform duration-300" href="#">
+<span class="material-symbols-outlined">precision_manufacturing</span>
+                    Precision Machining
+                </a>
+<a class="flex items-center gap-4 p-4 text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-transform duration-300" href="#">
+<span class="material-symbols-outlined">rocket_launch</span>
+                    Aerospace Components
+                </a>
+<a class="flex items-center gap-4 p-4 text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-transform duration-300" href="#">
+<span class="material-symbols-outlined">build</span>
+                    Tooling Solutions
+                </a>
+<a class="flex items-center gap-4 p-4 text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-transform duration-300" href="#">
+<span class="material-symbols-outlined">history_edu</span>
+                    Legacy Portfolio
+                </a>
+<a class="flex items-center gap-4 p-4 bg-secondary-container text-on-secondary-container rounded-lg font-label-caps text-label-caps transition-transform duration-300" href="#">
+<span class="material-symbols-outlined">request_quote</span>
+                    Contact Engineering
+                </a>
+</nav>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-80">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-gutter">
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start mt-8">
+<!-- Left Column: Partner with Precision -->
+<div class="md:col-span-5 space-y-gutter">
+<div>
+<span class="font-label-caps text-label-caps text-primary mb-2 block">ESTABLISHED 1995</span>
+<h1 class="font-display-lg text-headline-lg text-on-surface leading-tight">Partner with Precision</h1>
+<p class="font-body-lg text-on-surface-variant mt-4 leading-relaxed">
+                                Our engineering facility is equipped to handle complex aerospace and industrial requirements. Reach out to our technical leads for direct consultation.
+                            </p>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<!-- WhatsApp Tile -->
+<div class="glass-panel p-6 rounded-lg flex items-center justify-between hover:bg-white/5 transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">chat</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">WHATSAPP BUSINESS</p>
+<p class="font-headline-md text-on-surface text-lg">+91 98200 00000</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+</div>
+<!-- Email Tile -->
+<div class="glass-panel p-6 rounded-lg flex items-center justify-between hover:bg-white/5 transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">ENGINEERING INQUIRIES</p>
+<p class="font-headline-md text-on-surface text-lg">specs@sampadaeng.com</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+</div>
+</div>
+<div class="glass-panel p-6 rounded-lg overflow-hidden relative border-l-4 border-primary">
+<h3 class="font-label-caps text-label-caps text-primary mb-2">OPERATIONAL HOURS</h3>
+<div class="flex justify-between text-body-md py-1">
+<span class="text-on-surface-variant">Mon — Fri</span>
+<span class="text-on-surface">08:00 - 20:00 IST</span>
+</div>
+<div class="flex justify-between text-body-md py-1">
+<span class="text-on-surface-variant">Saturday</span>
+<span class="text-on-surface">09:00 - 16:00 IST</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Request a Quote Form -->
+<div class="md:col-span-7">
+<div class="glass-panel p-gutter rounded-xl shadow-2xl border-white/5">
+<div class="mb-gutter border-b border-white/5 pb-gutter">
+<h2 class="font-headline-md text-on-surface">Request a Technical Quote</h2>
+<p class="text-on-surface-variant font-body-md">Fill out the project specifications below to receive a feasibility report and cost estimate within 48 hours.</p>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">FULL NAME</label>
+<input class="w-full bg-surface-container-highest border border-outline-variant p-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all text-on-surface" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">COMPANY / ORGANIZATION</label>
+<input class="w-full bg-surface-container-highest border border-outline-variant p-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all text-on-surface" placeholder="Aerospace Systems Ltd." type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">MATERIAL SPECIFICATION</label>
+<select class="w-full bg-surface-container-highest border border-outline-variant p-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all text-on-surface appearance-none">
+<option>Titanium Grade 5</option>
+<option>Stainless Steel 316L</option>
+<option>Aluminum 7075</option>
+<option>Inconel 718</option>
+<option>Custom (Specify below)</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">QUANTITY (UNITS)</label>
+<input class="w-full bg-surface-container-highest border border-outline-variant p-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all text-on-surface" placeholder="100" type="number"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">TECHNICAL REQUIREMENTS &amp; PROJECT SCOPE</label>
+<textarea class="w-full bg-surface-container-highest border border-outline-variant p-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all text-on-surface" placeholder="Describe tolerances, surface finishes, and specific manufacturing requirements..." rows="4"></textarea>
+</div>
+<div class="flex items-center gap-4 p-4 border border-outline-variant rounded-lg bg-surface/40">
+<span class="material-symbols-outlined text-primary">upload_file</span>
+<div>
+<p class="font-body-md text-on-surface">Upload Blueprints / CAD Files</p>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">PDF, DXF, STEP (MAX 25MB)</p>
+</div>
+<button class="ml-auto bg-surface-container px-4 py-2 text-label-caps font-label-caps hover:bg-primary/10 transition-colors" type="button">CHOOSE FILE</button>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container font-headline-md py-4 rounded-lg hover:brightness-110 active:scale-[0.99] transition-all shadow-xl shadow-primary/20" type="submit">
+                                    SUBMIT FOR ENGINEERING REVIEW
+                                </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Full-Width Map Section -->
+<section class="mt-gutter mb-gutter">
+<div class="glass-panel rounded-xl overflow-hidden relative group">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<div class="h-[450px] relative">
+<img class="w-full h-full object-cover grayscale opacity-40 group-hover:grayscale-0 group-hover:opacity-60 transition-all duration-700" data-alt="An isometric technical floor plan of a heavy engineering facility, shown as a blue-tinted wireframe holographic overlay in a dark warehouse. The environment is dark and professional, with glowing amber lights marking exits and critical infrastructure. The style is cinematic and modern, representing a high-tech manufacturing hub with precise architectural details and industrial atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZTdwoLRD3houD0oD81lEHogke9_7rOgx_1M_tCSu6w8h76eOSx5drdTcpa3QDatv5b-RkK6HYeP3T--1HHsEosaVjTEqQIAUMN9ZGTg5nFHdrXvg_2VIDp2M8BKuxzSEdx-N-BbEGkEoiavEzEFrgom_mJvJ6RnpqNRxeBAd7-tZOQh3nA-TzonP34AS67oAhkBvXYLXlsF6R_g666bHli12ZFHR5wqkqjiSeOzHzimoNxufd9zbkAsX_0lvMJ61PCeL_3ru4wOg"/>
+<!-- Floating Location Card -->
+<div class="absolute bottom-10 left-10 z-20 glass-panel p-8 rounded-lg max-w-md shadow-2xl border-primary/20">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">location_on</span>
+<h3 class="font-headline-md text-on-surface mb-2">Virar East Facility</h3>
+<p class="text-on-surface-variant font-body-md leading-relaxed mb-6">
+                                    Plot No. 42, Engineering Cluster Zone, Phase II, Virar East, Palghar District, Maharashtra 401305, India.
+                                </p>
+<a class="inline-flex items-center gap-2 text-primary font-label-caps text-label-caps hover:underline" href="#">
+                                    GET NAVIGATION DATA <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+<div class="absolute top-10 right-10 z-20 flex flex-col gap-2">
+<div class="bg-primary px-3 py-1 text-black font-label-caps text-[10px] tracking-tighter">HQ FACILITY</div>
+<div class="bg-surface-container px-3 py-1 text-white font-label-caps text-[10px] tracking-tighter">SECURE ZONE</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant flex flex-col gap-gutter px-margin-mobile py-12 md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+<div>
+<p class="font-headline-md text-on-surface">SAMPADA</p>
+<p class="font-body-md text-secondary mt-2 uppercase tracking-widest text-xs">Precision Defined Since 1995</p>
+</div>
+<div class="flex flex-wrap gap-margin-mobile">
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-opacity" href="#">Privacy Protocol</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-opacity" href="#">Technical Specs</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-opacity" href="#">Quality Assurance</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-opacity" href="#">Global Logistics</a>
+</div>
+</div>
+<div class="border-t border-white/5 pt-8">
+<p class="text-on-surface-variant font-body-md text-sm text-center">© 2024 SAMPADA ENGINEERING WORKS. PRECISION DEFINED.</p>
+</div>
+</footer>
+</main>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-surface/90 backdrop-blur-xl border-t border-white/5 shadow-[0_-8px_32px_rgba(0,0,0,0.4)] flex justify-around items-center py-2 pb-safe">
+<div class="flex flex-col items-center justify-center text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-label-caps mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-label-caps text-label-caps mt-1">Products</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined">account_tree</span>
+<span class="font-label-caps text-label-caps mt-1">Process</span>
+</div>
+<div class="flex flex-col items-center justify-center text-primary active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">send_money</span>
+<span class="font-label-caps text-label-caps mt-1">Quote</span>
+</div>
+</nav>
+</body></html>

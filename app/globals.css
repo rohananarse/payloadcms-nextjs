@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        color-scheme: dark;
+    }
+
+    body {
+        @apply bg-background text-on-surface font-sans antialiased;
+    }
+
+    h1 {
+        @apply font-display font-bold text-display-lg;
+    }
+
+    h2 {
+        @apply font-display font-bold text-headline-lg;
+    }
+
+    h3 {
+        @apply font-display font-bold text-headline-md;
+    }
+
+    h4 {
+        @apply font-display font-bold text-headline-md;
+    }
+
+    p {
+        @apply text-body-md;
+    }
+
+    a {
+        @apply transition-colors duration-200;
+    }
+
+    button {
+        @apply transition-all duration-200;
+    }
+}
+
+@layer components {
+    .container {
+        @apply mx-auto max-w-container px-4 sm:px-6 lg:px-8;
+    }
+
+    .glass-border {
+        @apply border border-white/10 bg-surface-container/50 shadow-glass backdrop-blur-md;
+    }
+
+    .glass-card {
+        @apply rounded-lg glass-border p-6;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center rounded-full bg-primary-container px-8 py-3 text-body-md font-semibold text-on-primary transition-all duration-200 hover:bg-[#ff7a1a] active:bg-[#e55a00];
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center rounded-full border border-white/20 px-8 py-3 text-body-md font-semibold text-on-surface transition-all duration-200 hover:bg-surface-container;
+    }
+
+    .section-header {
+        @apply mb-12 text-center;
+    }
+
+    .section-header-eyebrow {
+        @apply mb-2 text-body-md font-semibold uppercase tracking-wider text-secondary;
+    }
+
+    .section-header-title {
+        @apply mb-4 text-4xl font-display font-bold leading-tight text-on-surface sm:text-5xl md:text-6xl;
+    }
+
+    .section-header-desc {
+        @apply mx-auto max-w-2xl text-body-lg text-on-surface-variant;
+    }
+}
+
+::selection {
+    @apply bg-primary-container text-on-primary-container;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-surface;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-surface-container-high rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-outline;
+}
